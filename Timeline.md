@@ -1,5 +1,7 @@
 # Project Timeline
 
+***
+
 * 6/19:
 * Write lower-level use cases
 * Meet to discuss lower-level use cases and approach
