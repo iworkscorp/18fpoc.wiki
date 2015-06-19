@@ -2,6 +2,6 @@
 
 We will use this site to manage the documentation, timeline, and development of the prototype for the 18F mini-project
 
-
+The Project Plan can be found here <https://github.com/iworkscorp/18fpoc/wiki/Timeline>
 
 ***
