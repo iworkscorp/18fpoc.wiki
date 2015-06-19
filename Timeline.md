@@ -30,12 +30,14 @@
 * 6/24: Wednesday
 * Daily standup
 * Review changes to prototype
+* Complete all items from attachment E by COB
 
 ***
 
 * 6/25: Thursday
 * Daily standup
 * Review changes to prototype
+* Review documentation for accuracy and completeness
 * All documentation completed by COB
 
 ***
